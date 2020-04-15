@@ -1,4 +1,5 @@
 _This workshop is part of [Battlesnake stay home and code](https://play.battlesnake.com/events/stay-home-and-code/)_
+It will be lived stream twice on April the 16th and 20th 2020 from 2:00 PM to 3:00 PM (see [event agenda](https://play.battlesnake.com/events/stay-home-and-code/#schedule))
 
 The workshop content is the Github project itself: https://github.com/awslabs/sagemaker-battlesnake-ai
 
