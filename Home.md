@@ -1,3 +1,10 @@
+## Snakes in tournament
+
+We registered 3 variants of this project to the April 2020 Battlesnake virtual tournament in sponsor category.
+You can see here the games:
+[here](https://www.twitch.tv/videos/602731416?filter=highlights&sort=time)
+Go to **10'41" for beginning of games**
+
 ## Workshops
 
 [Battlesnake stay home and code](https://play.battlesnake.com/events/stay-home-and-code/) workshop in April 2020 page: [here](https://github.com/awslabs/sagemaker-battlesnake-ai/wiki/Amazon-SageMaker-Battlesnake---Workshop-April-16th-&-20th-2020)
