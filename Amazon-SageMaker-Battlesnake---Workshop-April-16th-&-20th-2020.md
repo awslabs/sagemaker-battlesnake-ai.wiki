@@ -1,4 +1,4 @@
-Short link to this page: **https://tinyurl.com/battlesnake-aws**
+**This workshop has been recorded on Twitch: https://www.twitch.tv/battlesnakeofficial/video/597795050**
 
 _This workshop is part of [Battlesnake stay home and code](https://play.battlesnake.com/events/stay-home-and-code/)_
 It will be lived stream twice on April the 16th and 20th 2020 from 2:00 PM to 3:00 PM (see [event agenda](https://play.battlesnake.com/events/stay-home-and-code/#schedule))
