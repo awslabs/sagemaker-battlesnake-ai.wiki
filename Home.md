@@ -2,8 +2,10 @@
 
 We registered 3 variants of this project to the April 2020 Battlesnake virtual tournament in sponsor category.
 You can see here the games:
-[here](https://www.twitch.tv/videos/602731416?filter=highlights&sort=time)
-Go to **10'41" for beginning of games**
+* [game1](https://play.battlesnake.com/g/07c776a3-fa86-4482-b20c-41a5457adfd9/?title=Group%20B%20-%20Game%201)
+* [game2](https://play.battlesnake.com/g/88ea41b5-ab15-497a-8338-150ae95ca2fa/?title=Group%20B%20-%20Game%202)
+* [game3](https://play.battlesnake.com/g/0be2b1ca-224b-4a0e-a9fc-a37334ce3c53/?title=Group%20A%20-%20Game%202)
+* [game4](https://play.battlesnake.com/g/535a8e2e-a528-415c-9ab3-b5e91718e8df/?title=Group%20A%20-%20Game%201)
 
 ## Workshops
 
